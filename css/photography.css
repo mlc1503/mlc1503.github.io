@@ -19,7 +19,7 @@ div.picture-container {
 .text-composition {
     display: flex;
     justify-content: space-between;
-    padding: 0.5rem;
+    padding: 0.5em;
     color: black;
 }
 
